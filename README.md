@@ -5,7 +5,7 @@
 # 関数の解説  
 ## BSA(h : float , w : float , form : str ) : 戻り値はfloat
 ### 引数  
-+ h : 身長(cm), w : 体重(kg), form : 式の種類(デフォルトでは"Dubois", その他に"Shintani", "Fujimoto")
++ h : 身長(cm), w : 体重(kg), form : 式の種類(デフォルトでは"Dubois", その他に"Fujimoto" , "Shintani")
   
 ### 戻値  
 + 体表面積(m^2)をfloatで返します
